@@ -1,0 +1,63 @@
+{
+  "index.html": {
+    "file": "assets/index-C2KpwBdv.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/views/CoursView.vue",
+      "src/views/CoursDetailView.vue",
+      "src/views/ExercicesView.vue",
+      "src/views/AnnalesView.vue",
+      "src/views/SouwelView.vue"
+    ],
+    "css": [
+      "assets/index-DCYlv2PS.css"
+    ]
+  },
+  "src/views/AnnalesView.vue": {
+    "file": "assets/AnnalesView-B1pNDXEP.js",
+    "name": "AnnalesView",
+    "src": "src/views/AnnalesView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/views/CoursDetailView.vue": {
+    "file": "assets/CoursDetailView-BlPhzxu_.js",
+    "name": "CoursDetailView",
+    "src": "src/views/CoursDetailView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/views/CoursView.vue": {
+    "file": "assets/CoursView-CX-iQ0XD.js",
+    "name": "CoursView",
+    "src": "src/views/CoursView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/views/ExercicesView.vue": {
+    "file": "assets/ExercicesView-CQOE84Ho.js",
+    "name": "ExercicesView",
+    "src": "src/views/ExercicesView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/views/SouwelView.vue": {
+    "file": "assets/SouwelView-H3ARkpVB.js",
+    "name": "SouwelView",
+    "src": "src/views/SouwelView.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  }
+}

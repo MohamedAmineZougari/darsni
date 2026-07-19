@@ -1,0 +1,11 @@
+# Ignorer les dépendances Node.js du frontend
+frontend/node_modules/
+
+# Ignorer les fichiers de logs et d'environnement
+npm-debug.log*
+.env
+.env.local
+
+# Ignorer les fichiers système OS
+.DS_Store
+Thumbs.db
